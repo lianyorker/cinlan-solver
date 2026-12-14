@@ -1,0 +1,25 @@
+.venv/
+__pycache__/
+*.pyc
+models/
+data/
+*.part
+
+# 调试截图（本机产物）
+hcap_debug/
+*.png
+
+# 内部运维脚本（耦合私有基础设施/账号运营，不公开）
+docs/
+scripts/google_flow.py
+scripts/google_iap_downgrade.py
+scripts/google_scan_probe.py
+scripts/google_session_harvest.py
+scripts/google_signin_cdp.py
+scripts/google_signin_probe.py
+scripts/opencode_recon.py
+scripts/opencode_register.py
+scripts/workbuddy_register.py
+scripts/sms_jiema.py
+scripts/grid_llm.py
+scripts/bench_results.json
